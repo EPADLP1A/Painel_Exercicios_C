@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Painel de Exercícios de C</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1>Exercícios de C: Variáveis e Operadores</h1>
+    <div id="user-bar" hidden>
+      <span id="user-info"></span>
+      <button id="logout">Terminar sessão</button>
+    </div>
+  </header>
+
+  <main>
+    <section id="auth">
+      <h2 id="auth-title">Iniciar sessão</h2>
+      <form id="auth-form">
+        <label id="nome-label" hidden>Nome completo
+          <input id="nome" type="text" autocomplete="name">
+        </label>
+        <label>E-mail (@epad.edu.pt)
+          <input id="email" type="email" required autocomplete="email">
+        </label>
+        <label>Palavra-passe
+          <input id="password" type="password" required minlength="8" autocomplete="current-password">
+        </label>
+        <button type="submit" id="auth-submit">Entrar</button>
+      </form>
+      <p><a href="#" id="toggle-mode">Ainda não tens conta? Regista-te</a></p>
+      <p id="auth-msg" role="status"></p>
+    </section>
+
+    <section id="dashboard" hidden>
+      <p id="role-info"></p>
+      <div class="table-wrap">
+        <table id="tabela">
+          <thead></thead>
+          <tbody></tbody>
+        </table>
+      </div>
+    </section>
+  </main>
+
+  <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+  <script src="app.js"></script>
+</body>
+</html>
